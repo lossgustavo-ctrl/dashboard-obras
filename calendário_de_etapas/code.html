@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pt-br"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Cronograma de Etapas</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#137fec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="flex h-screen w-full">
+<!-- SideNavBar -->
+<aside class="flex-shrink-0 w-64 bg-[#111418] flex flex-col justify-between p-4 border-r border-white/10">
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="Company Logo" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDzku3ELDmJnbubPh6x4Hym4X5Nx0WjPJDoBYSNdYJYP__XwgjDw5UxmMa82DdgAqb5Xox__jtR1sWvM_iGexFuTUKM4qF9kUAntTXeFpwUGS1m86RCjH69hLIhCS2Np55B0_H4gIe6rhAUBTdGvfVzEaBBR1ANQ85UAzGe7hSL6ZTcugEkGFPo4nwwXMpTzV5bQaoW-CoRva7zxALdD-llCiFxb68pW1aQgo9b6D__Y2KUIgIINy9jBcSMhBAmgOHo-2oMq1X2IMBh");'></div>
+<div class="flex flex-col">
+<h1 class="text-white text-base font-medium leading-normal">Engenharia S.A.</h1>
+<p class="text-[#9dabb9] text-sm font-normal leading-normal">Gerenciamento de Projetos</p>
+</div>
+</div>
+<nav class="flex flex-col gap-2 mt-4">
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-white/70 hover:bg-white/5 transition-colors" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<p class="text-sm font-medium leading-normal">Dashboard</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-white/70 hover:bg-white/5 transition-colors" href="#">
+<span class="material-symbols-outlined">folder</span>
+<p class="text-sm font-medium leading-normal">Projetos</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg bg-primary/20 text-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">calendar_month</span>
+<p class="text-sm font-medium leading-normal">Cronograma</p>
+</a>
+</nav>
+</div>
+<div class="flex flex-col gap-4">
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary hover:bg-primary/90 text-white text-sm font-bold leading-normal tracking-[0.015em] transition-colors">
+<span class="truncate">Novo Projeto</span>
+</button>
+<div class="flex flex-col gap-1">
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-white/70 hover:bg-white/5 transition-colors" href="#">
+<span class="material-symbols-outlined">settings</span>
+<p class="text-sm font-medium leading-normal">Configurações</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-white/70 hover:bg-white/5 transition-colors" href="#">
+<span class="material-symbols-outlined">help_center</span>
+<p class="text-sm font-medium leading-normal">Ajuda</p>
+</a>
+</div>
+</div>
+</aside>
+<!-- Main Content -->
+<main class="flex-1 flex flex-col overflow-hidden">
+<div class="flex-1 p-6 lg:p-8 flex overflow-hidden">
+<div class="flex flex-1 flex-col bg-white dark:bg-[#1C252E] rounded-xl shadow-sm border border-black/5 dark:border-white/10">
+<!-- PageHeading -->
+<header class="p-6 border-b border-black/5 dark:border-white/10">
+<div class="flex flex-wrap justify-between items-start gap-3">
+<div class="flex flex-col gap-2">
+<p class="text-2xl font-black leading-tight tracking-tight text-gray-900 dark:text-white">Cronograma de Etapas</p>
+<p class="text-gray-500 dark:text-[#9dabb9] text-sm font-normal leading-normal">Visualize e gerencie todos os prazos e liberações de engenharia.</p>
+</div>
+</div>
+</header>
+<div class="flex flex-1 overflow-hidden">
+<!-- Calendar View -->
+<div class="flex flex-col flex-1">
+<!-- Toolbar -->
+<div class="flex flex-wrap items-center justify-between gap-4 p-4 border-b border-black/5 dark:border-white/10">
+<div class="flex items-center gap-2">
+<button class="p-2 text-gray-500 dark:text-white rounded-lg hover:bg-gray-100 dark:hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined text-xl">chevron_left</span>
+</button>
+<p class="text-base font-bold text-gray-900 dark:text-white text-center w-32">Outubro 2024</p>
+<button class="p-2 text-gray-500 dark:text-white rounded-lg hover:bg-gray-100 dark:hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined text-xl">chevron_right</span>
+</button>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-9 px-3 bg-gray-100 dark:bg-white/10 text-gray-700 dark:text-white text-sm font-medium leading-normal hover:bg-gray-200 dark:hover:bg-white/20 transition-colors">
+<span class="truncate">Hoje</span>
+</button>
+</div>
+<!-- SegmentedButtons -->
+<div class="flex h-9 items-center justify-center rounded-lg bg-gray-100 dark:bg-background-dark p-1 w-full sm:w-auto">
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-md px-4 text-gray-500 dark:text-[#9dabb9] has-[:checked]:bg-white dark:has-[:checked]:bg-[#283039] has-[:checked]:text-gray-900 dark:has-[:checked]:text-white text-sm font-medium leading-normal transition-colors">
+<span class="truncate">Mês</span>
+<input checked="" class="invisible w-0" name="view_mode" type="radio" value="Mês"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-md px-4 text-gray-500 dark:text-[#9dabb9] has-[:checked]:bg-white dark:has-[:checked]:bg-[#283039] has-[:checked]:text-gray-900 dark:has-[:checked]:text-white text-sm font-medium leading-normal transition-colors">
+<span class="truncate">Semana</span>
+<input class="invisible w-0" name="view_mode" type="radio" value="Semana"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-md px-4 text-gray-500 dark:text-[#9dabb9] has-[:checked]:bg-white dark:has-[:checked]:bg-[#283039] has-[:checked]:text-gray-900 dark:has-[:checked]:text-white text-sm font-medium leading-normal transition-colors">
+<span class="truncate">Dia</span>
+<input class="invisible w-0" name="view_mode" type="radio" value="Dia"/>
+</label>
+</div>
+</div>
+<!-- Calendar Grid -->
+<div class="grid grid-cols-7 flex-1 overflow-hidden">
+<div class="text-center py-3 border-b border-r border-black/5 dark:border-white/10"><p class="text-xs font-bold text-gray-500 dark:text-gray-400 uppercase">Dom</p></div>
+<div class="text-center py-3 border-b border-r border-black/5 dark:border-white/10"><p class="text-xs font-bold text-gray-500 dark:text-gray-400 uppercase">Seg</p></div>
+<div class="text-center py-3 border-b border-r border-black/5 dark:border-white/10"><p class="text-xs font-bold text-gray-500 dark:text-gray-400 uppercase">Ter</p></div>
+<div class="text-center py-3 border-b border-r border-black/5 dark:border-white/10"><p class="text-xs font-bold text-gray-500 dark:text-gray-400 uppercase">Qua</p></div>
+<div class="text-center py-3 border-b border-r border-black/5 dark:border-white/10"><p class="text-xs font-bold text-gray-500 dark:text-gray-400 uppercase">Qui</p></div>
+<div class="text-center py-3 border-b border-r border-black/5 dark:border-white/10"><p class="text-xs font-bold text-gray-500 dark:text-gray-400 uppercase">Sex</p></div>
+<div class="text-center py-3 border-b border-black/5 dark:border-white/10"><p class="text-xs font-bold text-gray-500 dark:text-gray-400 uppercase">Sáb</p></div>
+<!-- Calendar days with events -->
+<div class="relative p-2 border-b border-r border-black/5 dark:border-white/10 text-gray-400 dark:text-gray-600"><span class="text-sm">29</span></div>
+<div class="relative p-2 border-b border-r border-black/5 dark:border-white/10 text-gray-400 dark:text-gray-600"><span class="text-sm">30</span></div>
+<div class="relative p-2 border-b border-r border-black/5 dark:border-white/10 text-gray-900 dark:text-white"><span class="text-sm">1</span></div>
+<div class="relative p-2 border-b border-r border-black/5 dark:border-white/10 text-gray-900 dark:text-white"><span class="text-sm">2</span></div>
+<div class="relative p-2 border-b border-r border-black/5 dark:border-white/10 text-gray-900 dark:text-white space-y-1"><span class="text-sm">3</span>
+<div class="p-1 rounded bg-[#F57C00]/20 text-[#F57C00] cursor-pointer hover:opacity-80"><p class="text-xs font-bold truncate">Obra Ed. Central - Liberação Estrutural</p></div>
+</div>
+<div class="relative p-2 border-b border-r border-black/5 dark:border-white/10 text-gray-900 dark:text-white"><span class="text-sm">4</span></div>
+<div class="relative p-2 border-b border-black/5 dark:border-white/10 text-gray-900 dark:text-white"><span class="text-sm">5</span></div>
+<div class="relative p-2 border-b border-r border-black/5 dark:border-white/10 text-gray-900 dark:text-white"><span class="text-sm">6</span></div>
+<div class="relative p-2 border-b border-r border-black/5 dark:border-white/10 text-gray-900 dark:text-white space-y-1"><span class="text-sm">7</span>
+<div class="p-1 rounded bg-[#1976D2]/20 text-[#1976D2] cursor-pointer hover:opacity-80"><p class="text-xs font-bold truncate">Shopping Plaza - Início Fundações</p></div>
+</div>
+<div class="relative p-2 border-b border-r border-black/5 dark:border-white/10 text-gray-900 dark:text-white"><span class="text-sm">8</span></div>
+<div class="relative p-2 border-b border-r border-black/5 dark:border-white/10 text-gray-900 dark:text-white"><span class="text-sm">9</span></div>
+<div class="relative p-2 border-b border-r border-black/5 dark:border-white/10 text-gray-900 dark:text-white space-y-1"><span class="text-sm">10</span>
+<div class="p-1 rounded bg-[#388E3C]/20 text-[#388E3C] cursor-pointer hover:opacity-80"><p class="text-xs font-bold truncate">Ponte Rio-Mar - Projeto Aprovado</p></div>
+</div>
+<div class="relative p-2 border-b border-r border-black/5 dark:border-white/10 text-gray-900 dark:text-white"><span class="text-sm">11</span></div>
+<div class="relative p-2 border-b border-black/5 dark:border-white/10 text-gray-900 dark:text-white"><span class="text-sm">12</span></div>
+<div class="relative p-2 border-b border-r border-black/5 dark:border-white/10 text-gray-900 dark:text-white"><span class="text-sm">13</span></div>
+<div class="relative p-2 border-b border-r border-black/5 dark:border-white/10 text-gray-900 dark:text-white"><span class="text-sm">14</span></div>
+<div class="relative p-2 border-b border-r border-black/5 dark:border-white/10 text-gray-900 dark:text-white"><span class="text-sm">15</span></div>
+<div class="relative p-2 border-b border-r border-black/5 dark:border-white/10 text-gray-900 dark:text-white space-y-1"><span class="text-sm">16</span>
+<div class="p-1 rounded bg-[#D32F2F]/20 text-[#D32F2F] cursor-pointer hover:opacity-80"><p class="text-xs font-bold truncate">Obra Ed. Central - Deadline Aprov.</p></div>
+<div class="p-1 rounded bg-[#1976D2]/20 text-[#1976D2] cursor-pointer hover:opacity-80"><p class="text-xs font-bold truncate">Aeroporto Sul - Revisão Elétrica</p></div>
+</div>
+<div class="relative p-2 border-b border-r border-black/5 dark:border-white/10 text-gray-900 dark:text-white"><span class="text-sm">17</span></div>
+<div class="relative p-2 border-b border-r border-black/5 dark:border-white/10 text-gray-900 dark:text-white"><span class="text-sm">18</span></div>
+<div class="relative p-2 border-b border-black/5 dark:border-white/10 text-gray-900 dark:text-white"><span class="text-sm">19</span></div>
+<div class="relative p-2 border-b border-r border-black/5 dark:border-white/10 text-gray-900 dark:text-white"><span class="text-sm">20</span></div>
+<div class="relative p-2 border-b border-r border-black/5 dark:border-white/10 text-gray-900 dark:text-white"><span class="text-sm">21</span></div>
+<div class="relative p-2 border-b border-r border-black/5 dark:border-white/10 text-gray-900 dark:text-white"><span class="text-sm">22</span></div>
+<div class="relative p-2 border-b border-r border-black/5 dark:border-white/10 text-gray-900 dark:text-white"><span class="text-sm">23</span></div>
+<div class="relative p-2 border-b border-r border-black/5 dark:border-white/10 text-gray-900 dark:text-white"><span class="text-sm">24</span></div>
+<div class="relative p-2 border-b border-r border-black/5 dark:border-white/10 text-gray-900 dark:text-white"><span class="text-sm">25</span></div>
+<div class="relative p-2 border-b border-black/5 dark:border-white/10 text-gray-900 dark:text-white"><span class="text-sm">26</span></div>
+<div class="relative p-2 border-r border-black/5 dark:border-white/10 text-gray-900 dark:text-white"><span class="text-sm">27</span></div>
+<div class="relative p-2 border-r border-black/5 dark:border-white/10 text-gray-900 dark:text-white"><span class="text-sm">28</span></div>
+<div class="relative p-2 border-r border-black/5 dark:border-white/10 text-gray-900 dark:text-white"><span class="text-sm">29</span></div>
+<div class="relative p-2 border-r border-black/5 dark:border-white/10 text-gray-900 dark:text-white"><span class="text-sm">30</span></div>
+<div class="relative p-2 border-r border-black/5 dark:border-white/10 text-gray-900 dark:text-white"><span class="text-sm">31</span></div>
+<div class="relative p-2 border-r border-black/5 dark:border-white/10 text-gray-400 dark:text-gray-600"><span class="text-sm">1</span></div>
+<div class="relative p-2 text-gray-400 dark:text-gray-600"><span class="text-sm">2</span></div>
+</div>
+</div>
+<!-- Filters Panel -->
+<aside class="w-72 border-l border-black/5 dark:border-white/10 p-6 flex-shrink-0 flex flex-col gap-6">
+<h3 class="text-lg font-bold text-gray-900 dark:text-white">Filtros</h3>
+<div class="flex flex-col gap-4">
+<div>
+<label class="text-sm font-medium text-gray-700 dark:text-gray-300 mb-2 block" for="search-project">Buscar por projeto</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-gray-400">search</span>
+<input class="w-full h-10 pl-10 pr-4 rounded-lg border border-gray-300 dark:border-white/20 bg-transparent text-sm text-gray-900 dark:text-white focus:ring-primary focus:border-primary" id="search-project" placeholder="Nome do projeto..." type="text"/>
+</div>
+</div>
+<div>
+<label class="text-sm font-medium text-gray-700 dark:text-gray-300 mb-2 block" for="status-obra">Status da Obra</label>
+<select class="w-full h-10 px-3 rounded-lg border border-gray-300 dark:border-white/20 bg-transparent text-sm text-gray-900 dark:text-white focus:ring-primary focus:border-primary" id="status-obra">
+<option>Todos</option>
+<option>Em Andamento</option>
+<option>Finalizada</option>
+<option>Pendente</option>
+</select>
+</div>
+<div>
+<p class="text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">Tipo de Marco</p>
+<div class="space-y-3">
+<label class="flex items-center gap-3 cursor-pointer">
+<input checked="" class="h-4 w-4 rounded border-gray-300 text-red-500 focus:ring-red-500" style="--tw-ring-color: #D32F2F;" type="checkbox"/>
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-[#D32F2F]"></span>
+<span class="text-sm text-gray-800 dark:text-gray-200">Deadline Aprovação</span>
+</div>
+</label>
+<label class="flex items-center gap-3 cursor-pointer">
+<input checked="" class="h-4 w-4 rounded border-gray-300 text-green-600 focus:ring-green-600" style="--tw-ring-color: #388E3C;" type="checkbox"/>
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-[#388E3C]"></span>
+<span class="text-sm text-gray-800 dark:text-gray-200">Aprovado / Concluído</span>
+</div>
+</label>
+<label class="flex items-center gap-3 cursor-pointer">
+<input checked="" class="h-4 w-4 rounded border-gray-300 text-orange-500 focus:ring-orange-500" style="--tw-ring-color: #F57C00;" type="checkbox"/>
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-[#F57C00]"></span>
+<span class="text-sm text-gray-800 dark:text-gray-200">Liberação Engenharia</span>
+</div>
+</label>
+<label class="flex items-center gap-3 cursor-pointer">
+<input checked="" class="h-4 w-4 rounded border-gray-300 text-blue-600 focus:ring-blue-600" style="--tw-ring-color: #1976D2;" type="checkbox"/>
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-[#1976D2]"></span>
+<span class="text-sm text-gray-800 dark:text-gray-200">Etapa em Andamento</span>
+</div>
+</label>
+</div>
+</div>
+</div>
+</aside>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>

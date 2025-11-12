@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pt-br"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Detalhes da Obra</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#137fec",
+            "background-light": "#f6f7f8",
+            "background-dark": "#101922",
+          },
+          fontFamily: {
+            "display": ["Manrope", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+    }
+  </style>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+<div class="flex min-h-screen">
+<!-- SideNavBar -->
+<aside class="flex h-screen min-h-[700px] w-64 flex-col justify-between bg-[#111418] p-4 sticky top-0">
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-3 p-2">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="User profile picture" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC0ye8KdC0J0E4ErxAbul3ASB0UYq71d-Wa3jGQLURHTeVzXHpjNo2tE2QnQS8r5OLD4VyKxQLqtSNxyBMsYo_gL8OTPdsUvWDDtCZbaNtgShd9TaPL9J5r8ibq5D8C-f2sbpXARazP5F0dclGE3UkyxWJaS0HLDJi_QRTrDojX034p2gcxz0RANZyHK52FWxJ_Oj-F89Wncr94DihQ3nHo7ZtXesREHSn11q27BXDn09twNv0Hnb_p_4p0YkzFKTaGp8ThGqWMM1rj");'></div>
+<div class="flex flex-col">
+<h1 class="text-white text-base font-medium leading-normal">Carlos Silva</h1>
+<p class="text-[#9dabb9] text-sm font-normal leading-normal">Gerente de Projetos</p>
+</div>
+</div>
+<nav class="flex flex-col gap-2">
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-white/10 transition-colors" href="index.html">
+<span class="material-symbols-outlined text-white text-2xl">grid_view</span>
+<p class="text-white text-sm font-medium leading-normal">Dashboard</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg bg-primary" href="obras-finalizadas.html">
+<span class="material-symbols-outlined text-white text-2xl font-bold">domain</span>
+<p class="text-white text-sm font-medium leading-normal">Obras</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-white/10 transition-colors" href="cronograma.html">
+<span class="material-symbols-outlined text-white text-2xl">calendar_month</span>
+<p class="text-white text-sm font-medium leading-normal">Cronograma</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-white/10 transition-colors" href="#">
+<span class="material-symbols-outlined text-white text-2xl">monitoring</span>
+<p class="text-white text-sm font-medium leading-normal">Relatórios</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-white/10 transition-colors" href="#">
+<span class="material-symbols-outlined text-white text-2xl">settings</span>
+<p class="text-white text-sm font-medium leading-normal">Configurações</p>
+</a>
+</nav>
+</div>
+<div class="flex flex-col gap-4">
+<a class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary/90 transition-colors" href="nova-obra.html">
+<span class="truncate">Nova Obra</span>
+</a>
+<div class="flex flex-col gap-1">
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-white/10 transition-colors" href="#">
+<span class="material-symbols-outlined text-white text-2xl">help</span>
+<p class="text-white text-sm font-medium leading-normal">Ajuda</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-white/10 transition-colors" href="#">
+<span class="material-symbols-outlined text-white text-2xl">logout</span>
+<p class="text-white text-sm font-medium leading-normal">Sair</p>
+</a>
+</div>
+</div>
+</aside>
+<!-- Main Content -->
+<main class="flex-1 p-8">
+<div class="max-w-7xl mx-auto">
+<!-- PageHeading -->
+<header class="flex flex-wrap justify-between items-center gap-4 mb-6">
+<div class="flex flex-col gap-1">
+<p class="text-slate-800 dark:text-white text-4xl font-black leading-tight tracking-[-0.033em]">Obra Edifício Comercial Central</p>
+<p class="text-slate-500 dark:text-[#9dabb9] text-base font-normal leading-normal">Acompanhe todos os detalhes e o progresso da obra.</p>
+</div>
+<div class="flex items-center gap-3">
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-white dark:bg-[#283039] text-slate-800 dark:text-white text-sm font-bold leading-normal tracking-[0.015em] border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors">
+<span class="truncate">Editar Obra</span>
+</button>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary/90 transition-colors">
+<span class="truncate">Gerar Relatório</span>
+</button>
+</div>
+</header>
+<!-- DescriptionList & ProgressBar -->
+<section class="bg-white dark:bg-[#111418] rounded-xl p-6 mb-8 border border-slate-200 dark:border-slate-800">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-x-4 gap-y-6">
+<div class="flex flex-col gap-1">
+<p class="text-slate-500 dark:text-[#9dabb9] text-sm font-normal leading-normal">Cliente</p>
+<p class="text-slate-800 dark:text-white text-sm font-semibold leading-normal">Construtora Alfa</p>
+</div>
+<div class="flex flex-col gap-1">
+<p class="text-slate-500 dark:text-[#9dabb9] text-sm font-normal leading-normal">Status</p>
+<p class="text-slate-800 dark:text-white text-sm font-semibold leading-normal">Em Andamento</p>
+</div>
+<div class="flex flex-col gap-1">
+<p class="text-slate-500 dark:text-[#9dabb9] text-sm font-normal leading-normal">Data de Início</p>
+<p class="text-slate-800 dark:text-white text-sm font-semibold leading-normal">15/01/2024</p>
+</div>
+<div class="flex flex-col gap-1">
+<p class="text-slate-500 dark:text-[#9dabb9] text-sm font-normal leading-normal">Previsão de Término</p>
+<p class="text-slate-800 dark:text-white text-sm font-semibold leading-normal">30/12/2024</p>
+</div>
+</div>
+<div class="flex flex-col gap-2 mt-6">
+<div class="flex gap-6 justify-between items-center">
+<p class="text-slate-800 dark:text-white text-base font-medium leading-normal">Progresso Geral da Obra</p>
+<p class="text-slate-800 dark:text-white text-sm font-bold leading-normal">65%</p>
+</div>
+<div class="rounded-full bg-slate-200 dark:bg-[#3b4754]">
+<div class="h-2 rounded-full bg-primary" style="width: 65%;"></div>
+</div>
+</div>
+</section>
+<!-- SectionHeader and Table -->
+<section>
+<div class="flex justify-between items-center mb-4">
+<h2 class="text-slate-800 dark:text-white text-[22px] font-bold leading-tight tracking-[-0.015em]">Gerenciamento de Etapas</h2>
+<button class="flex items-center gap-2 min-w-[84px] cursor-pointer justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary/90 transition-colors">
+<span class="material-symbols-outlined text-xl">add</span>
+<span class="truncate">Adicionar Etapa</span>
+</button>
+</div>
+<div class="overflow-x-auto bg-white dark:bg-[#111418] rounded-xl border border-slate-200 dark:border-slate-800">
+<table class="w-full text-sm text-left text-slate-500 dark:text-slate-400">
+<thead class="text-xs text-slate-700 dark:text-slate-300 uppercase bg-slate-50 dark:bg-[#1A242E]">
+<tr>
+<th class="px-4 py-3" scope="col">Pedido</th>
+<th class="px-4 py-3" scope="col">Etapa</th>
+<th class="px-4 py-3 text-right" scope="col">Peso Est. (kg)</th>
+<th class="px-4 py-3 text-right" scope="col">Peso Imp. (kg)</th>
+<th class="px-4 py-3 min-w-[150px]" scope="col">Progresso</th>
+<th class="px-4 py-3" scope="col">Dead Line Aprov.</th>
+<th class="px-4 py-3" scope="col">Data Aprovação</th>
+<th class="px-4 py-3" scope="col">Ações</th>
+</tr>
+</thead>
+<tbody>
+<tr class="border-b border-slate-200 dark:border-slate-800">
+<td class="px-4 py-3 font-medium text-slate-900 dark:text-white">P-00123</td>
+<td class="px-4 py-3 font-medium text-slate-900 dark:text-white">Fundação</td>
+<td class="px-4 py-3 text-right">15000</td>
+<td class="px-4 py-3 text-right">15000</td>
+<td class="px-4 py-3">
+<div class="flex items-center gap-2">
+<div class="w-full rounded-full bg-slate-200 dark:bg-[#3b4754]">
+<div class="h-2 rounded-full bg-green-500" style="width: 100%;"></div>
+</div>
+<span class="font-semibold text-slate-900 dark:text-white">100%</span>
+</div>
+</td>
+<td class="px-4 py-3">15/03/2024</td>
+<td class="px-4 py-3">
+<span class="px-2 py-1 text-xs font-medium rounded-full bg-green-100 dark:bg-green-900 text-green-800 dark:text-green-300">12/03/2024</span>
+</td>
+<td class="px-4 py-3">
+<div class="flex items-center gap-2">
+<a class="p-1 rounded-md hover:bg-slate-100 dark:hover:bg-slate-700" href="detalhes-etapa.html"><span class="material-symbols-outlined text-lg">edit</span></a>
+<button type="button" class="p-1 rounded-md hover:bg-slate-100 dark:hover:bg-slate-700"><span class="material-symbols-outlined text-lg">delete</span></button>
+</div>
+</td>
+</tr>
+<tr class="border-b border-slate-200 dark:border-slate-800">
+<td class="px-4 py-3 font-medium text-slate-900 dark:text-white">P-00124</td>
+<td class="px-4 py-3 font-medium text-slate-900 dark:text-white">Estrutura 1º Andar</td>
+<td class="px-4 py-3 text-right">12500</td>
+<td class="px-4 py-3 text-right">9800</td>
+<td class="px-4 py-3">
+<div class="flex items-center gap-2">
+<div class="w-full rounded-full bg-slate-200 dark:bg-[#3b4754]">
+<div class="h-2 rounded-full bg-yellow-500" style="width: 78.4%;"></div>
+</div>
+<span class="font-semibold text-slate-900 dark:text-white">78%</span>
+</div>
+</td>
+<td class="px-4 py-3">30/06/2024</td>
+<td class="px-4 py-3">
+<span class="px-2 py-1 text-xs font-medium rounded-full bg-yellow-100 dark:bg-yellow-900 text-yellow-800 dark:text-yellow-300">Pendente</span>
+</td>
+<td class="px-4 py-3">
+<div class="flex items-center gap-2">
+<a class="p-1 rounded-md hover:bg-slate-100 dark:hover:bg-slate-700" href="detalhes-etapa.html"><span class="material-symbols-outlined text-lg">edit</span></a>
+<button type="button" class="p-1 rounded-md hover:bg-slate-100 dark:hover:bg-slate-700"><span class="material-symbols-outlined text-lg">delete</span></button>
+</div>
+</td>
+</tr>
+<tr class="border-b border-slate-200 dark:border-slate-800">
+<td class="px-4 py-3 font-medium text-slate-900 dark:text-white">P-00125</td>
+<td class="px-4 py-3 font-medium text-slate-900 dark:text-white">Alvenaria</td>
+<td class="px-4 py-3 text-right">8000</td>
+<td class="px-4 py-3 text-right">2000</td>
+<td class="px-4 py-3">
+<div class="flex items-center gap-2">
+<div class="w-full rounded-full bg-slate-200 dark:bg-[#3b4754]">
+<div class="h-2 rounded-full bg-primary" style="width: 25%;"></div>
+</div>
+<span class="font-semibold text-slate-900 dark:text-white">25%</span>
+</div>
+</td>
+<td class="px-4 py-3">15/09/2024</td>
+<td class="px-4 py-3">
+<span class="px-2 py-1 text-xs font-medium rounded-full bg-yellow-100 dark:bg-yellow-900 text-yellow-800 dark:text-yellow-300">Pendente</span>
+</td>
+<td class="px-4 py-3">
+<div class="flex items-center gap-2">
+<a class="p-1 rounded-md hover:bg-slate-100 dark:hover:bg-slate-700" href="detalhes-etapa.html"><span class="material-symbols-outlined text-lg">edit</span></a>
+<button type="button" class="p-1 rounded-md hover:bg-slate-100 dark:hover:bg-slate-700"><span class="material-symbols-outlined text-lg">delete</span></button>
+</div>
+</td>
+</tr>
+<tr>
+<td class="px-4 py-3 font-medium text-slate-900 dark:text-white">P-00126</td>
+<td class="px-4 py-3 font-medium text-slate-900 dark:text-white">Cobertura</td>
+<td class="px-4 py-3 text-right">5000</td>
+<td class="px-4 py-3 text-right">0</td>
+<td class="px-4 py-3">
+<div class="flex items-center gap-2">
+<div class="w-full rounded-full bg-slate-200 dark:bg-[#3b4754]">
+<div class="h-2 rounded-full bg-slate-400" style="width: 0%;"></div>
+</div>
+<span class="font-semibold text-slate-900 dark:text-white">0%</span>
+</div>
+</td>
+<td class="px-4 py-3 text-red-500 font-semibold">15/05/2024</td>
+<td class="px-4 py-3">
+<span class="px-2 py-1 text-xs font-medium rounded-full bg-red-100 dark:bg-red-900 text-red-800 dark:text-red-300">Atrasado</span>
+</td>
+<td class="px-4 py-3">
+<div class="flex items-center gap-2">
+<a class="p-1 rounded-md hover:bg-slate-100 dark:hover:bg-slate-700" href="detalhes-etapa.html"><span class="material-symbols-outlined text-lg">edit</span></a>
+<button type="button" class="p-1 rounded-md hover:bg-slate-100 dark:hover:bg-slate-700"><span class="material-symbols-outlined text-lg">delete</span></button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+</div>
+</main>
+</div>
+</body></html>
+
+
+

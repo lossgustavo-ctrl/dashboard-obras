@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Criar Nova Obra</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#137fec",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101922",
+            },
+            fontFamily: {
+              "display": ["Manrope", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+        /* Custom styles for date input icon */
+        .date-input-container {
+            position: relative;
+        }
+        .date-input-icon {
+            position: absolute;
+            right: 0.75rem; /* 12px */
+            top: 50%;
+            transform: translateY(-50%);
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<main class="flex flex-1 justify-center py-10 md:py-16 px-4">
+<div class="layout-content-container flex flex-col max-w-4xl flex-1 space-y-8">
+<!-- Page Heading -->
+<div class="flex flex-wrap justify-between items-center gap-4">
+<div class="flex flex-col gap-1">
+<h1 class="text-3xl font-black leading-tight tracking-[-0.033em] text-zinc-900 dark:text-white">Criar Nova Obra</h1>
+<p class="text-base font-normal leading-normal text-zinc-600 dark:text-zinc-400">Preencha as informações abaixo para cadastrar uma nova obra no sistema.</p>
+</div>
+</div>
+<!-- Form Container -->
+<div class="bg-white dark:bg-[#1C2127] rounded-xl border border-zinc-200 dark:border-zinc-800 p-6 md:p-8 space-y-8">
+<!-- Seção 1: Identificação -->
+<div class="space-y-6">
+<h2 class="text-lg font-bold text-zinc-900 dark:text-white border-b border-zinc-200 dark:border-zinc-700 pb-3">Identificação</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-6">
+<label class="flex flex-col flex-1">
+<p class="text-sm font-medium leading-normal pb-2 text-zinc-800 dark:text-white">Fluig</p>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-zinc-900 dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-zinc-300 dark:border-[#3b4754] bg-zinc-50 dark:bg-[#111418] focus:border-primary h-12 placeholder:text-zinc-400 dark:placeholder:text-[#9dabb9] px-4 text-base font-normal leading-normal" placeholder="Insira o código Fluig" value=""/>
+</label>
+<label class="flex flex-col flex-1">
+<p class="text-sm font-medium leading-normal pb-2 text-zinc-800 dark:text-white">Pedido</p>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-zinc-900 dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-zinc-300 dark:border-[#3b4754] bg-zinc-50 dark:bg-[#111418] focus:border-primary h-12 placeholder:text-zinc-400 dark:placeholder:text-[#9dabb9] px-4 text-base font-normal leading-normal" placeholder="Insira o número do pedido" value=""/>
+</label>
+<label class="flex flex-col flex-1">
+<p class="text-sm font-medium leading-normal pb-2 text-zinc-800 dark:text-white">Cliente</p>
+<select class="form-select appearance-none flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-zinc-900 dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-zinc-300 dark:border-[#3b4754] bg-zinc-50 dark:bg-[#111418] focus:border-primary h-12 placeholder:text-zinc-400 dark:placeholder:text-[#9dabb9] px-4 text-base font-normal leading-normal">
+<option class="text-zinc-400" value="">Selecione um cliente</option>
+<option value="cliente1">Cliente Exemplo A</option>
+<option value="cliente2">Cliente Exemplo B</option>
+</select>
+</label>
+<label class="flex flex-col flex-1">
+<p class="text-sm font-medium leading-normal pb-2 text-zinc-800 dark:text-white">Unidade</p>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-zinc-900 dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-zinc-300 dark:border-[#3b4754] bg-zinc-50 dark:bg-[#111418] focus:border-primary h-12 placeholder:text-zinc-400 dark:placeholder:text-[#9dabb9] px-4 text-base font-normal leading-normal" placeholder="Insira a unidade" value=""/>
+</label>
+</div>
+</div>
+<!-- Seção 2: Detalhes Financeiros e Logísticos -->
+<div class="space-y-6">
+<h2 class="text-lg font-bold text-zinc-900 dark:text-white border-b border-zinc-200 dark:border-zinc-700 pb-3">Detalhes Financeiros e Logísticos</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-6">
+<label class="flex flex-col flex-1">
+<p class="text-sm font-medium leading-normal pb-2 text-zinc-800 dark:text-white">Valor (R$)</p>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-zinc-900 dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-zinc-300 dark:border-[#3b4754] bg-zinc-50 dark:bg-[#111418] focus:border-primary h-12 placeholder:text-zinc-400 dark:placeholder:text-[#9dabb9] px-4 text-base font-normal leading-normal" placeholder="0,00" value=""/>
+</label>
+<label class="flex flex-col flex-1">
+<p class="text-sm font-medium leading-normal pb-2 text-zinc-800 dark:text-white">Frete (R$)</p>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-zinc-900 dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-zinc-300 dark:border-[#3b4754] bg-zinc-50 dark:bg-[#111418] focus:border-primary h-12 placeholder:text-zinc-400 dark:placeholder:text-[#9dabb9] px-4 text-base font-normal leading-normal" placeholder="0,00" value=""/>
+</label>
+<label class="flex flex-col flex-1">
+<p class="text-sm font-medium leading-normal pb-2 text-zinc-800 dark:text-white">Verba de Projeto (R$)</p>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-zinc-900 dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-zinc-300 dark:border-[#3b4754] bg-zinc-50 dark:bg-[#111418] focus:border-primary h-12 placeholder:text-zinc-400 dark:placeholder:text-[#9dabb9] px-4 text-base font-normal leading-normal" placeholder="0,00" value=""/>
+</label>
+<label class="flex flex-col flex-1">
+<p class="text-sm font-medium leading-normal pb-2 text-zinc-800 dark:text-white">Peso (kg)</p>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-zinc-900 dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-zinc-300 dark:border-[#3b4754] bg-zinc-50 dark:bg-[#111418] focus:border-primary h-12 placeholder:text-zinc-400 dark:placeholder:text-[#9dabb9] px-4 text-base font-normal leading-normal" placeholder="0" value=""/>
+</label>
+</div>
+</div>
+<!-- Seção 3: Especificações Técnicas -->
+<div class="space-y-6">
+<h2 class="text-lg font-bold text-zinc-900 dark:text-white border-b border-zinc-200 dark:border-zinc-700 pb-3">Especificações Técnicas</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-6">
+<label class="flex flex-col flex-1 col-span-1 md:col-span-2">
+<p class="text-sm font-medium leading-normal pb-2 text-zinc-800 dark:text-white">Escopo</p>
+<textarea class="form-textarea flex w-full min-w-0 flex-1 resize-y overflow-hidden rounded-lg text-zinc-900 dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-zinc-300 dark:border-[#3b4754] bg-zinc-50 dark:bg-[#111418] focus:border-primary min-h-[120px] placeholder:text-zinc-400 dark:placeholder:text-[#9dabb9] p-4 text-base font-normal leading-normal" placeholder="Descreva o escopo detalhado da obra..."></textarea>
+</label>
+<label class="flex flex-col flex-1">
+<p class="text-sm font-medium leading-normal pb-2 text-zinc-800 dark:text-white">Material</p>
+<textarea class="form-textarea flex w-full min-w-0 flex-1 resize-y overflow-hidden rounded-lg text-zinc-900 dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-zinc-300 dark:border-[#3b4754] bg-zinc-50 dark:bg-[#111418] focus:border-primary min-h-[120px] placeholder:text-zinc-400 dark:placeholder:text-[#9dabb9] p-4 text-base font-normal leading-normal" placeholder="Liste os principais materiais..."></textarea>
+</label>
+<label class="flex flex-col flex-1">
+<p class="text-sm font-medium leading-normal pb-2 text-zinc-800 dark:text-white">Acabamento</p>
+<textarea class="form-textarea flex w-full min-w-0 flex-1 resize-y overflow-hidden rounded-lg text-zinc-900 dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-zinc-300 dark:border-[#3b4754] bg-zinc-50 dark:bg-[#111418] focus:border-primary min-h-[120px] placeholder:text-zinc-400 dark:placeholder:text-[#9dabb9] p-4 text-base font-normal leading-normal" placeholder="Detalhes sobre o acabamento..."></textarea>
+</label>
+</div>
+</div>
+<!-- Seção 4: Datas -->
+<div class="space-y-6">
+<h2 class="text-lg font-bold text-zinc-900 dark:text-white border-b border-zinc-200 dark:border-zinc-700 pb-3">Datas e Aprovações</h2>
+<div class="max-w-sm">
+<label class="flex flex-col flex-1">
+<p class="text-sm font-medium leading-normal pb-2 text-zinc-800 dark:text-white">Data de Aprovação da Proposta</p>
+<div class="date-input-container">
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-zinc-900 dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-zinc-300 dark:border-[#3b4754] bg-zinc-50 dark:bg-[#111418] focus:border-primary h-12 placeholder:text-zinc-400 dark:placeholder:text-[#9dabb9] px-4 text-base font-normal leading-normal" type="date"/>
+</div>
+</label>
+</div>
+</div>
+<!-- Ações -->
+<div class="flex justify-end items-center gap-4 pt-6 border-t border-zinc-200 dark:border-zinc-700">
+<a class="flex items-center justify-center gap-2 h-11 px-6 rounded-lg bg-zinc-200 dark:bg-zinc-700 text-zinc-800 dark:text-white font-semibold text-base transition-colors hover:bg-zinc-300 dark:hover:bg-zinc-600" href="index.html">Cancelar</a>
+<button class="flex items-center justify-center gap-2 h-11 px-6 rounded-lg bg-primary text-white font-semibold text-base transition-colors hover:bg-primary/90" type="submit">Salvar Obra</button>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+</body></html>
